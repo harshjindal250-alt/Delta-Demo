@@ -1,2 +1,2 @@
 # Delta-Demo
-this is for demo class
+this is for demo class.
